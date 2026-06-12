@@ -8,6 +8,22 @@
   <link rel="shortcut icon" href="favicon.ico" type="image/x-icon" />
   <title>Lab 10 - Return of the Party Horn</title>
 
+  <!-- Google Tag Manager -->
+  <script>
+    (function (w, d, s, l, i) {
+      w[l] = w[l] || [];
+      w[l].push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
+      const firstScript = d.getElementsByTagName(s)[0];
+      const tagManagerScript = d.createElement(s);
+      const dataLayerParam = l !== 'dataLayer' ? `&l=${l}` : '';
+
+      tagManagerScript.async = true;
+      tagManagerScript.src = `https://www.googletagmanager.com/gtm.js?id=${i}${dataLayerParam}`;
+      firstScript.parentNode.insertBefore(tagManagerScript, firstScript);
+    })(window, document, 'script', 'dataLayer', 'GTM-KSK2Z3RT');
+  </script>
+  <!-- End Google Tag Manager -->
+
   <!-- JS Confetti -->
   <script src="assets/scripts/js-confetti.browser.js"></script>
 
@@ -30,6 +46,13 @@
 </head>
 
 <body>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript>
+    <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KSK2Z3RT"
+      height="0" width="0" style="display:none;visibility:hidden"></iframe>
+  </noscript>
+  <!-- End Google Tag Manager (noscript) -->
+
   <header>
     <nav>
       <a href="speechSynth.html" title="Go to speech synthesizer">Speech Synthesizer</a>
