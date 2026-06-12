@@ -11,6 +11,19 @@
   <!-- JS Confetti -->
   <script src="assets/scripts/js-confetti.browser.js"></script>
 
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-0GCKLBT5LN"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+
+    function gtag() {
+      dataLayer.push(arguments);
+    }
+
+    gtag('js', new Date());
+    gtag('config', 'G-0GCKLBT5LN');
+  </script>
+
   <!-- Main Stylesheet & Scripts -->
   <link rel="stylesheet" href="assets/styles/global.css" />
   <script src="assets/scripts/partyHorn.js" type="module"></script>
@@ -51,6 +64,12 @@
     if (shouldApplyClass) {
       body.classList.add('blue');
     }
+
+    setTimeout(() => {
+      gtag('event', shouldApplyClass ? 'wait_30s_blue' : 'wait_30s_white', {
+        experiment_variant: shouldApplyClass ? 'blue' : 'white'
+      });
+    }, 30000);
   </script>
 </body>
 
